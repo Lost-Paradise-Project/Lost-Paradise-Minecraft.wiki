@@ -1,1 +1,1 @@
-Welcome to the Lost-Paradise-Minecraft wiki!
+Добро пожаловать на Вики Lost Paradise Minecraft
